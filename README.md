@@ -61,7 +61,7 @@ and an extended dataset of 60 questions.
 | ROUGE-2 | 0.1751 | 0.2419 |
 | ROUGE-L | 0.3013 | 0.3642 |
 | Detected rejection rate | 46.67% | 86.67% |
-| Average response time (answerable questions) | 0.46 s | 2.64 s |
+| Average response time (answerable questions) | 0.46 s | 2.44 s |
 
 The optimized Qwen RAG model achieved higher ROUGE scores 
 and better rejection of unsupported questions, although 

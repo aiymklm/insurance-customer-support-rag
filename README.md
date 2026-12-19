@@ -62,7 +62,6 @@ insurance question answering and retrieved sources.
 ## Kaggle Research Notebook
 https://www.kaggle.com/code/aiymkalmaganbet/aiym-kalmaganbet-nlp-final
 
-
 ## Author
 
 **Aiym Kalmaganbet**

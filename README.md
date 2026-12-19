@@ -72,12 +72,6 @@ it required more generation time.
 The project includes a chatbot interface for demonstrating 
 insurance question answering and retrieved sources.
 
-## How to Run
-
-1. Open the project notebook in Kaggle.
-2. Enable GPU acceleration and Internet access.
-3. Run the notebook cells in order.
-4. Test the chatbot using insurance-related questions.
 
 ## Limitations
 
@@ -86,12 +80,6 @@ insurance question answering and retrieved sources.
 - AI-assisted correctness assessments require human verification.
 - The chatbot is an academic prototype.
 
-## Declaration of AI Tool Usage
-
-OpenAI ChatGPT was used as an assistance tool during 
-project development, code preparation, evaluation dataset 
-preparation, preliminary correctness assessment and 
-interpretation of experimental results.
 
 ## Author
 

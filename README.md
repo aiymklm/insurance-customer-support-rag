@@ -53,24 +53,14 @@ and an extended dataset of 60 questions.
 6. Answer generation
 7. Response evaluation
 
-## Experimental Results
-
-| Metric | FLAN-T5-base RAG | Optimized Qwen RAG |
-|---|---:|---:|
-| ROUGE-1 | 0.3202 | 0.4282 |
-| ROUGE-2 | 0.1751 | 0.2419 |
-| ROUGE-L | 0.3013 | 0.3642 |
-| Detected rejection rate | 46.67% | 86.67% |
-| Average response time (answerable questions) | 0.46 s | 2.44 s |
-
-The optimized Qwen RAG model achieved higher ROUGE scores 
-and better rejection of unsupported questions, although 
-it required more generation time.
 
 ## Chatbot Interface
 
 The project includes a chatbot interface for demonstrating 
 insurance question answering and retrieved sources.
+
+## Kaggle Research Notebook
+https://www.kaggle.com/code/aiymkalmaganbet/aiym-kalmaganbet-nlp-final
 
 
 ## Author

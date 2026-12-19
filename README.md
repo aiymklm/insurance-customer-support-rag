@@ -73,14 +73,6 @@ The project includes a chatbot interface for demonstrating
 insurance question answering and retrieved sources.
 
 
-## Limitations
-
-- Limited number of source documents.
-- Generated answers may contain inaccuracies.
-- AI-assisted correctness assessments require human verification.
-- The chatbot is an academic prototype.
-
-
 ## Author
 
 **Aiym Kalmaganbet**
